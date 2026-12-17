@@ -1286,8 +1286,13 @@ footer a:hover {
   }
 
   .book-with-cover {
-    grid-template-columns: 1fr 120px;
-    gap: 1rem;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .book-with-cover > a {
+    order: -1;
+    width: 155px;
   }
 
   .video-grid {
